@@ -1,24 +1,18 @@
 ### Salom! 👋
 
-Men **elektronika va robototexnika** bilan işlayman: sxemotexnika, mikrokontrollerlar, hardware engineering. Android va veb loyihalar keyingi o‘rinda.
+Men **elektronika va robototexnika** bilan işlayman. Yo‘nalişlarim: sxemotexnika, mikrokontrollerlar (STM32), dvigatel boşqaruvi, kinematika, agrar robotlar; dasturiy tomondan Android, veb va sun’iy intellekt.
 
 ## Robototexnika va elektronika
 
 | Loyiha | Nima |
 |---|---|
 | [**5-DoF manipulyator**](https://github.com/INSHAAALLAHPROGRAMMIST/5_DoF_Manipulator_Vis) | Agrar robot manipulyatorining to‘g‘ri va teskari kinematikasi, 3D vizualizatsiya. Python, matplotlib |
-| Manipulyator boshqaruvi | STM32F407 mikrokontrolleri, qadamli dvigatellar va LoRa aloqa. Ish jarayonida, repo hozircha yopiq |
+| Manipulyator boşqaruvi | STM32F407 mikrokontrolleri, qadamli dvigatellar va LoRa aloqa. Ish jarayonida, repo hozircha yopiq |
 | [**stm32f407-uart-test**](https://github.com/INSHAAALLAHPROGRAMMIST/stm32f407-uart-test) | STM32F407 UART sinovlari uçun repo |
-
-**Yo‘nalişlarim:** sxemotexnika, STM32 va boşqa mikrokontrollerlar, dvigatel boşqaruvi, kinematika, agrar robotlar.
 
 ## Dasturiy loyihalar
 
-| Loyiha | Nima |
-|---|---|
-| [**Davra**](https://github.com/INSHAAALLAHPROGRAMMIST/davra) | Telegram API asosidagi norasmiy Android ilova: yaqinlar, muhim sanalar, ixçam sozlamalar |
-| [**Söz**](https://github.com/INSHAAALLAHPROGRAMMIST/alifbo-klaviatura) | Yangi özbek alifbosi (`ö ğ ş ç`) uçun Android klaviatura |
-| [**AI-training**](https://github.com/INSHAAALLAHPROGRAMMIST/AI-training) | Sun’iy intellekt kursi mashqlari |
+Elektronikadan taşqari [**Davra**](https://github.com/INSHAAALLAHPROGRAMMIST/davra) (Telegram API asosidagi norasmiy Android ilova), [**Söz**](https://github.com/INSHAAALLAHPROGRAMMIST/alifbo-klaviatura) (yangi özbek alifbosi uçun Android klaviatura) va [**AI-training**](https://github.com/INSHAAALLAHPROGRAMMIST/AI-training) (sun’iy intellekt kursi mashqlari) ustida ham işlaganman.
 
 ## Aloqa
 
