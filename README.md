@@ -1,23 +1,25 @@
 ### Salom! 👋
 
-Men dasturçiman. Android ilovalari, robototexnika va özbek tili uçun vositalar bilan işlayman.
+Men **elektronika va robototexnika** bilan işlayman: sxemotexnika, mikrokontrollerlar, hardware engineering. Android va veb loyihalar keyingi o‘rinda.
 
-## Oçiq loyihalar
+## Robototexnika va elektronika
 
 | Loyiha | Nima |
 |---|---|
-| [**Davra**](https://github.com/INSHAAALLAHPROGRAMMIST/davra) | Telegram API asosidagi norasmiy Android ilova: yaqinlar, muhim sanalar, ixçam sozlamalar. Kotlin/Java |
-| [**Söz**](https://github.com/INSHAAALLAHPROGRAMMIST/alifbo-klaviatura) | Yangi özbek alifbosi (`ö ğ ş ç`) uçun Android klaviatura. Kotlin |
 | [**5-DoF manipulyator**](https://github.com/INSHAAALLAHPROGRAMMIST/5_DoF_Manipulator_Vis) | Agrar robot manipulyatorining to‘g‘ri va teskari kinematikasi, 3D vizualizatsiya. Python, matplotlib |
-| [**AI-training**](https://github.com/INSHAAALLAHPROGRAMMIST/AI-training) | Sun’iy intellekt kursi mashqlari. Jupyter |
+| Manipulyator boshqaruvi | STM32F407 mikrokontrolleri, qadamli dvigatellar va LoRa aloqa. Ish jarayonida, repo hozircha yopiq |
+| [**stm32f407-uart-test**](https://github.com/INSHAAALLAHPROGRAMMIST/stm32f407-uart-test) | STM32F407 UART sinovlari uçun repo |
 
-## Qiziqişlarim
+**Yo‘nalişlarim:** sxemotexnika, STM32 va boşqa mikrokontrollerlar, dvigatel boşqaruvi, kinematika, agrar robotlar.
 
-- **Android va Telegram API:** özbekça va ixçam, foydalanuvçini kuzatmaydigan ilovalar
-- **Robototexnika:** STM32 mikrokontrollerlar, kinematika, agrar robotlar
-- **Özbek tili va yangi alifbo:** klaviatura, matn vositalari
-- **Veb:** Astro, React, Firebase (onlayn kitob dökoni tajribasi)
+## Dasturiy loyihalar
+
+| Loyiha | Nima |
+|---|---|
+| [**Davra**](https://github.com/INSHAAALLAHPROGRAMMIST/davra) | Telegram API asosidagi norasmiy Android ilova: yaqinlar, muhim sanalar, ixçam sozlamalar |
+| [**Söz**](https://github.com/INSHAAALLAHPROGRAMMIST/alifbo-klaviatura) | Yangi özbek alifbosi (`ö ğ ş ç`) uçun Android klaviatura |
+| [**AI-training**](https://github.com/INSHAAALLAHPROGRAMMIST/AI-training) | Sun’iy intellekt kursi mashqlari |
 
 ## Aloqa
 
-GitHub’da [issue](https://github.com/INSHAAALLAHPROGRAMMIST/davra/issues) oçişingiz mumkin.
+📧 [savdoyi@ya.ru](mailto:savdoyi@ya.ru)
