@@ -10,6 +10,8 @@ Robototexnika, elektronika va dasturlaş bilan şuğullanaman: sxema va mikrokon
 
 | Loyiha | Nima | Holat |
 |---|---|---|
+| [**Robot-mashina**](https://github.com/INSHAAALLAHPROGRAMMIST/robot-mashina) | Telefon bilan boshqariladigan 4 motorli robot, ikki variant: Uno + L293D va ESP32 + ZK-BM1; Wi-Fi pult, HC-SR04 masofa datçigi, har variant uçun sxema. Arduino (C++) | oçiq |
+| [**BLE-BMS → UART köprisi**](https://github.com/INSHAAALLAHPROGRAMMIST/bms-ble-uart-koprik) | ESP32 batareya BMS’idan BLE orqali ma’lumot olib, monitorga UART’da JBD freymi çiqaradi. MicroPython | oçiq |
 | [**5-DoF manipulyator**](https://github.com/INSHAAALLAHPROGRAMMIST/5_DoF_Manipulator_Vis) | Agrar robot manipulyatorining to‘g‘ri va teskari kinematikasi, 3D vizualizatsiya. Python, matplotlib | oçiq |
 | **Manipulyator boşqaruvi** | STM32F407: LoRa (E220) orqali kelgan buyruqlar bölyiça to‘rtta qadamli dvigatelni boşqaruv | ish jarayonida, repo yopiq |
 
@@ -25,8 +27,8 @@ Robototexnika, elektronika va dasturlaş bilan şuğullanaman: sxema va mikrokon
 
 | | |
 |---|---|
-| **Apparat** | STM32 (F103, F407), ESP32, Arduino; qadamli dvigatellar va drayverlar; LoRa; I²C, UART; sxemotexnika |
-| **Dasturiy** | C (STM32CubeIDE), Python (numpy, matplotlib), Kotlin va Java (Android), JavaScript (veb) |
+| **Apparat** | STM32 (F103, F407), ESP32, Arduino; DC va qadamli dvigatellar, L293D, ZK-BM1 va boşqa drayverlar; HC-SR04; BLE, Wi-Fi, LoRa; I²C, UART; batareya (18650, BMS); sxemotexnika |
+| **Dasturiy** | C va C++ (STM32CubeIDE, Arduino), MicroPython, Python (numpy, matplotlib), Kotlin va Java (Android), JavaScript (veb) |
 
 ## Aloqa
 
