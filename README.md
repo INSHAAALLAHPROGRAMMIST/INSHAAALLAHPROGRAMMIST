@@ -19,7 +19,6 @@ Robototexnika, elektronika va dasturlaş bilan şuğullanaman: sxema va mikrokon
 |---|---|---|
 | [**Davra**](https://github.com/INSHAAALLAHPROGRAMMIST/davra) | Telegram API asosidagi norasmiy Android ilova: yaqinlar, muhim sanalar, ixçam sozlamalar | oçiq |
 | [**Söz**](https://github.com/INSHAAALLAHPROGRAMMIST/alifbo-klaviatura) | Yangi özbek alifbosi (`ö ğ ş ç`) uçun oflayn Android klaviatura | oçiq |
-| [**Zamon Books (arxiv)**](https://github.com/INSHAAALLAHPROGRAMMIST/zamon-books-beta) | Özbek tilidagi onlayn kitob dökoni: ish tarixi [`z.b`](https://github.com/INSHAAALLAHPROGRAMMIST/z.b) va [`beta`](https://github.com/INSHAAALLAHPROGRAMMIST/zamon-books-beta) repolarida | arxiv |
 | [**AI-training**](https://github.com/INSHAAALLAHPROGRAMMIST/AI-training) | Sun’iy intellekt kursi: bank mijozlari ma’lumotlarini tahlil qiliş | oçiq |
 
 ## Asboblar
