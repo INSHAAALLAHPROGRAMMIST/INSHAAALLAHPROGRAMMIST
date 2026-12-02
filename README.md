@@ -12,7 +12,6 @@ Robototexnika, elektronika va dasturlaş bilan şuğullanaman: sxema va mikrokon
 |---|---|---|
 | [**5-DoF manipulyator**](https://github.com/INSHAAALLAHPROGRAMMIST/5_DoF_Manipulator_Vis) | Agrar robot manipulyatorining to‘g‘ri va teskari kinematikasi, 3D vizualizatsiya. Python, matplotlib | oçiq |
 | **Manipulyator boşqaruvi** | STM32F407: LoRa (E220) orqali kelgan buyruqlar bölyiça to‘rtta qadamli dvigatelni boşqaruv | ish jarayonida, repo yopiq |
-| [**stm32f407-uart-test**](https://github.com/INSHAAALLAHPROGRAMMIST/stm32f407-uart-test) | STM32F407 UART sinovlari uçun repo | rejada |
 
 ## Dasturiy loyihalar
 
