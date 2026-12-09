@@ -1,10 +1,10 @@
 <h1 align="center">Robototexnika, elektronika va dasturlaş</h1>
 
 <p align="center">
-  <sub>sxemotexnika &nbsp;·&nbsp; mikrokontrollerlar &nbsp;·&nbsp; dvigatel boşqaruvi &nbsp;·&nbsp; kinematika &nbsp;·&nbsp; Android &nbsp;·&nbsp; veb &nbsp;·&nbsp; sun’iy intellekt</sub>
+  <sub>sxemotexnika &nbsp;·&nbsp; mikrokontrollerlar &nbsp;·&nbsp; dvigatel boşqaruvi &nbsp;·&nbsp; kinematika &nbsp;·&nbsp; Android &nbsp;·&nbsp; veb &nbsp;·&nbsp; vibe coding</sub>
 </p>
 
-Robototexnika, elektronika va dasturlaş bilan şuğullanaman: sxema va mikrokontrollerdan Android ilova, veb sayt va sun’iy intellektgaçha.
+Robototexnika, elektronika va dasturlaş bilan şuğullanaman: sxema va mikrokontrollerdan Android ilova va veb saytgaçha; dasturlaşda vibe codingdan ham foydalanaman.
 
 ## Robototexnika va elektronika
 
