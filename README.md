@@ -22,7 +22,8 @@ Robototexnika, elektronika va dasturlaş bilan şuğullanaman: sxema va mikrokon
 | [**Davra**](https://github.com/INSHAAALLAHPROGRAMMIST/davra) | Telegram API asosidagi norasmiy Android ilova: yaqinlar, muhim sanalar, ixçam sozlamalar | oçiq |
 | [**Söz**](https://github.com/INSHAAALLAHPROGRAMMIST/alifbo-klaviatura) | Yangi özbek alifbosi (`ö ğ ş ç`) uçun oflayn Android klaviatura | oçiq |
 | [**PDF Körgiç**](https://github.com/INSHAAALLAHPROGRAMMIST/pdf-korgich) | Oflayn, reklamasiz Android PDF körgiç: matn tanlaş va nusxalaş, belgi va çizma, skanerdan matn taniş (OCR), taqdimot. Kotlin, Jetpack Compose | oçiq, sinov versiyasi |
-| [**AI-training**](https://github.com/INSHAAALLAHPROGRAMMIST/AI-training) | Sun’iy intellekt kursi: bank mijozlari ma’lumotlarini tahlil qiliş | oçiq |
+| [**TozaPC**](https://github.com/INSHAAALLAHPROGRAMMIST/toza-pc) | Oflayn, reklamasiz Windows tozalagiçi: vaqtinçalik fayllar va kesh, avtoyuklanish, eskirgan reestr yozuvlari (zaxira bilan), o‘rnatilgan dasturlar. Python, Tkinter | oçiq |
+| [**Sinov**](https://github.com/INSHAAALLAHPROGRAMMIST/sinov) | Internetsiz işlaydigan test ilovasi: savollar Word, Excel, CSV yoki matndan kiritiladi. Kotlin, Jetpack Compose | oçiq |
 
 ## Asboblar
 
