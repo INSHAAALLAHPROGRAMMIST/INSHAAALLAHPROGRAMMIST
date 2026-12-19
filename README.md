@@ -23,10 +23,14 @@ Robototexnika, elektronika va dasturlaş bilan şuğullanaman: sxema va mikrokon
 | [**Söz**](https://github.com/INSHAAALLAHPROGRAMMIST/alifbo-klaviatura) | Yangi özbek alifbosi (`ö ğ ş ç`) uçun oflayn Android klaviatura | oçiq |
 | [**PDF Körgiç**](https://github.com/INSHAAALLAHPROGRAMMIST/pdf-korgich) | Oflayn, reklamasiz Android PDF körgiç: matn tanlaş va nusxalaş, belgi va çizma, skanerdan matn taniş (OCR), taqdimot. Kotlin, Jetpack Compose | oçiq, sinov versiyasi |
 | [**Ovoz Studiyasi**](https://github.com/INSHAAALLAHPROGRAMMIST/ovoz-studiya) | Özbekça matn va şe’rni internetsiz ovozga aylantiradi: Windows va [Android](https://github.com/INSHAAALLAHPROGRAMMIST/ovoz-studiya-android). Ovoz: Gapi’ning Gapiring modeli. Python, Kotlin | oçiq, sinov versiyasi |
+| [**MD Körgiç**](https://github.com/INSHAAALLAHPROGRAMMIST/md-korgich) | Reklamasiz Windows Markdown körgiç: `.md` faylni çiroyli körinişda oçadi, fayl özgarsa özi yangilanadi | oçiq, sinov versiyasi |
+| [**Muqova**](https://github.com/INSHAAALLAHPROGRAMMIST/muqova) | LibreOffice hujjatlarini bitta oynada tablarda oçadi (Windows; Linux versiyasi hali sinalmagan) | oçiq, sinov versiyasi |
 | [**TozaPC**](https://github.com/INSHAAALLAHPROGRAMMIST/toza-pc) | Oflayn, reklamasiz Windows tozalagiçi: vaqtinçalik fayllar va keş, avtoyuklaniş, eskirgan reestr yozuvlari (zaxira bilan), örnatilgan dasturlar. Python, Tkinter | oçiq |
 | [**TozaTel**](https://github.com/INSHAAALLAHPROGRAMMIST/toza-tel) | Reklamasiz, internet ruxsatisiz Android tozalagiçi: çiqindi va katta fayllar, ilovalar hajmi, şubhali ruxsatlardan ogohlantiriş. Kotlin | oçiq, sinov versiyasi |
 | [**Driver Updater**](https://github.com/INSHAAALLAHPROGRAMMIST/driver-updater) | Windows drayverlarini rasmiy Microsoft manbalaridan yangilaydi, internetsiz kompyuter uçun ham. Python | oçiq, sinov versiyasi |
 | [**Sinov**](https://github.com/INSHAAALLAHPROGRAMMIST/sinov) | Internetsiz işlaydigan test ilovasi: savollar Word, Excel, CSV yoki matndan kiritiladi. Kotlin, Jetpack Compose | oçiq |
+
+Ilovalar va yuklab oliş havolalari bir joyda: [asqotar.uz](https://asqotar.uz) ([sayt kodi](https://github.com/INSHAAALLAHPROGRAMMIST/asqotar)).
 
 ## Asboblar
 
